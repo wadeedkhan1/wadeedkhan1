@@ -85,8 +85,8 @@ At work, I handle the backend and infrastructure side of a Remote Monitoring & M
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **ERPedia** *(FYP, Lead)* | ERP-agnostic natural-language interface for Odoo 18, ERPNext v15, and Dolibarr 20. Runs every call through an MCP server using the user's own permissions, model allowlists, HMAC draft approvals, and a 153-task benchmark. | FastMCP · FastAPI · LangGraph · pgvector · Ollama | *FAST-NUCES FYP* |
-| **Munshi** | Offline Roman-Urdu bookkeeping assistant for Pakistani kiryana shops (Qwen Local Hackathon 2026). Plain Python handles balance math; a fine-tuned 1.7B model extracts structured ledger fields. | Qwen3-1.7B · QLoRA · Unsloth · GGUF · Ollama · SQLite | [Repo](https://github.com/wadeedkhan1/munshi) · [Model](https://huggingface.co/wadeedkhan1/munshi-qwen3-1.7b-gguf) |
-| **Odoo AI Coder** | Domain-adapted 7B coder model for Odoo 17. Built a Python parser extracting 1,050 verified instruction pairs from open-source Odoo modules (models, XML views, security CSVs, manifests). | Qwen2.5-Coder-7B · QLoRA · Unsloth · Ollama | [Repo](https://github.com/wadeedkhan1/unsloth-odoo-ai-coder) · [Model](https://huggingface.co/wadeedkhan1/odoo-qwen2.5-coder-7b) |
+| **Munshi** | Offline Roman-Urdu bookkeeping assistant for Pakistani kiryana shops (Qwen Local Hackathon 2026). Plain Python handles balance math; a fine-tuned 1.7B model extracts structured ledger fields. | Qwen3-1.7B · QLoRA · Unsloth · GGUF · Ollama · SQLite | [Repo](https://github.com/wadeedkhan1/munshi)&nbsp;·&nbsp;[Model](https://huggingface.co/wadeedkhan1/munshi-qwen3-1.7b-gguf) |
+| **Odoo AI Coder** | Domain-adapted 7B coder model for Odoo 17. Built a Python parser extracting 1,050 verified instruction pairs from open-source Odoo modules (models, XML views, security CSVs, manifests). | Qwen2.5-Coder-7B · QLoRA · Unsloth · Ollama | [Repo](https://github.com/wadeedkhan1/unsloth-odoo-ai-coder)&nbsp;·&nbsp;[Model](https://huggingface.co/wadeedkhan1/odoo-qwen2.5-coder-7b) |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
